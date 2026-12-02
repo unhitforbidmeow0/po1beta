@@ -1,0 +1,9 @@
+{
+  "accessMode": "external",
+  "id": "2byhnvu982",
+  "envVars": {
+    "ZITE_COARENA_API_KEY": {
+      "description": "API key for the Coarena OpenAI-compatible endpoint used by PlexOne chat"
+    }
+  }
+}
